@@ -1,0 +1,15 @@
+
+  
+    public GameObject Game;
+    public GameObject Subtitles;
+    public GameObject Loading;
+    public SubtitleScript subtitleScript;
+
+IEnumerator DelayedAction()
+    {
+        yield return new WaitForSeconds(5f);
+        Loading.SetActive(false);
+        Subtitles.SetActive(true);
+        subtitleScript.writeSubtitles();
+        Game.SetActive(true); 
+    }
