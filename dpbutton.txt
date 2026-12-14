@@ -1,0 +1,14 @@
+public class MenuButtonTest : MonoBehaviour
+
+{
+    public GameObject BackMenu;
+    public GameObject Loading;
+
+    public void DisappearButton()
+    {
+        Loading.SetActive(true);
+        StartCoroutine(DelayedAction());
+      
+    }
+    
+}
